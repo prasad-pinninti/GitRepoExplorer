@@ -77,7 +77,7 @@ Because the app uses **ES6 JavaScript modules**, open it through a local HTTP se
 1. Push all project files to a public GitHub repository.
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, select branch **`main`** and folder **`/ (root)`**, then click **Save**.
-4. Your site will be live at `https://<your-username>.github.io/<repo-name>/`.
+4. Your site will be live at https://prasad-pinninti.github.io/GitRepoExplorer/.
 
 ---
 
